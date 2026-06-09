@@ -1,0 +1,131 @@
+/*Reset  básico para remover espaçamentos padrão*/
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+/*Estilo do corpo da página*/
+
+
+body{
+    font-family: Arial, sans-serif; /* Fonte Padrão  */
+    background-color: #121212;  /* Fundo escuro   */
+    color: #ffffff; /* Cor do texto */
+
+}
+
+/* Cabeçalho */
+header{
+    background-color: #1f1f1f; /* Fundo do header */
+    text-align: center;       /* Centraliza o texto */
+    padding: 20 px;          /* Espaçamento interno */
+}
+ 
+/* Menu de navegação */
+
+nav{
+     
+    background-color: #333;
+
+}
+
+/* Lista do menu */
+
+nav ul{
+
+    display:flex; /* Coloca os itens lado a lado */
+    justify-content: center; /* Centraliza */
+    list-style: none; /* Remove os marcadores */
+
+}
+
+/* Itens do Menu */
+nav ul li a{
+    text-decoration: none; /* Remove Sublinhado */
+    color: white;
+    font-weight: bold;
+
+}
+
+/* Efeito ao passar o mouse */
+nav ul li a: hover {
+
+    color: #00ffcc;
+
+}
+
+/* Área principal * /
+
+main{
+display: flex;
+justify-content: center;
+gap: 20px; /* Espaço entre os cards */
+padding: 20 px;
+flex-wrap:wrap; /* Quebra linha em telas menores */
+
+}
+
+
+/*  Card de Jogos */
+.card{ 
+
+    background-color: #1e1e1e;
+    border-radius: 10px; /* Bordas redondas */
+    width: 300px;
+    text-align:center;
+    padding: 15px;
+    transition: transform 0.3s; /* Animação Suave */
+
+}
+
+/* Efeito ao passar o mouse no card */
+.card:hover{
+    transform:scale(1.05);/* Aumenta levemente */
+
+}
+
+/* Imagem do Card */
+.card img {
+     width: 100%;
+     border-radius: 10px;
+
+}
+
+/* Título de Card */
+.card h2{
+    margin:10px 0;
+
+
+}
+
+/* Botão */
+.card button{
+    background-color: #00ffcc;
+    border: none;
+padding: 10px;
+border-radius: 5px;
+cursor:pointer;
+
+}
+
+/* Efeito no botão */
+.card button:hover {
+    background-color: #000ccaa;
+
+}
+
+/* Rodapé */ 
+footer{
+
+    text-align: center;
+    padding: 15px;
+    background-color: #1f1f1f;
+    margin-top:20px;
+    
+}
+
+
